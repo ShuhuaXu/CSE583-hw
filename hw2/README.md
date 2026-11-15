@@ -1,0 +1,1 @@
+I did this homework mostly on my own by looking at the tutorials and objectives. I only consulted AI when I learned the git branch -f command.
